@@ -1,8 +1,8 @@
 Welcome to ycloud!
 Ycloud builder is a free, fast and efficient construction tool
-# Q1: what can cloud do?
+# what can cloud do?
 ## Ycloud can play music for you and build it quickly
-# Q2: does ycloud need money？
+# does ycloud need money？
 ## Totally free! The exception, of course, is if you need to be faster or sponsor us
 # I am a student. I have no money. Can I use it?
 ## Of course, you are using and promoting is to give us the greatest motivation!
